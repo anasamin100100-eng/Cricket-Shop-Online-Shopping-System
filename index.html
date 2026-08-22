@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cricket Shop — Design Patterns</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">🏏</div>
+    <h1>Cricket Shop</h1>
+    <p class="subtitle">Online Shopping System</p>
+    <p class="db">● Database Connected Successfully!</p>
+    <hr>
+    <div class="cart-title">YOUR CART</div>
+    <div id="cart" class="cart"></div>
+    <hr>
+    <div class="total-label">TOTAL</div>
+    <div id="total" class="total">Rs. 0</div>
+    <hr>
+    <div class="patterns">
+      <div>① Singleton</div>
+      <div>② Factory Method</div>
+      <div>③ Strategy</div>
+      <div>④ Observer</div>
+      <div>⑤ Decorator</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header>
+      <button id="backBtn" class="back hidden">← Back</button>
+      <div>
+        <h2 id="stepTitle">Select a Product</h2>
+        <p id="stepSub">Factory Method Pattern — choose your premium equipment</p>
+      </div>
+    </header>
+
+    <section id="content"></section>
+    <div class="log-wrap">
+      <strong>PATTERN LOG</strong>
+      <pre id="log"></pre>
+    </div>
+  </main>
+
+  <script src="patterns.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
